@@ -1,0 +1,25 @@
+{
+  "shuyan_api_key": "sk-YlDvhUy2Nl6mBnWWHiEgVLsurZqkkCEzoPbnIBTwR7W6JXWY",
+  "api_base_url": "https://platform.shuyanai.com/v1",
+  "module_models": {
+    "default":    "deepseek-v4-flash",
+    "content":    "qwen3.7-max",
+    "wechat":     "deepseek-v4-flash",
+    "avatar":     "deepseek-v4-pro",
+    "sales":      "glm-5.2",
+    "seo":        "kimi-k2.6",
+    "workflow":   "MiniMax-M3",
+    "service":    "kimi-k2.5",
+    "dashboard":  "deepseek-v4-pro",
+    "live":       "qwen3.7-max",
+    "traffic":    "glm-5.2",
+    "compliance": "kimi-k2.6",
+    "writing":    "deepseek-v4-pro"
+  },
+  "image_model": "doubao-seedream-5-0-260128",
+  "video_model": {
+    "provider": "kling",
+    "model_name": "kling-v2-6"
+  },
+  "siliconflow_api_key": ""
+}
